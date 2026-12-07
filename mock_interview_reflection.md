@@ -1,7 +1,7 @@
 # Mock interview reflection
 
-**Interviewer** My mentor  
-**Date** Unspecified
+**Interviewer** An anonymous mentor interviewed me  
+**Date** 6 December 2026
 
 ## What went well
 
@@ -16,4 +16,5 @@ My mentor explained that memorising answers can make it harder to adapt when an 
 - **Week 1.** Do three 25-minute SQL sessions on joins, grouping and window functions using the PesaPap tables. For each query, explain its expected output and check it against a known total.
 - **Twice this week.** Record five 60–90 second answers using differently worded prompts. Review whether I answered the question directly and explained one reason or example.
 - **Next mock interview.** Ask my mentor to interrupt with two follow-ups. Start with a short breathing exercise, then ask for feedback on SQL accuracy, listening and depth.
+
 
